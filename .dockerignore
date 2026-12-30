@@ -1,0 +1,8 @@
+.git
+.venv
+data
+runs
+cache
+checkpoints
+paper/generated
+*.pdf

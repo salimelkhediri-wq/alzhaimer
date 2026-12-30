@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "FBEXAI-AD: Blockchain-Verified Federated Learning for Alzheimer's Disease Staging from Structural MRI, with a Test of Visual Explanations"
+type: software
+license: MIT
+authors:
+  - family-names: "El Khediri"
+    given-names: "Salim"
+    affiliation: "Qassim University"
+  - family-names: "Moulahi"
+    given-names: "Tarek"
+    affiliation: "Qassim University"
+  - family-names: "Zeadally"
+    given-names: "Sherali"
+    affiliation: "University of Kentucky"
